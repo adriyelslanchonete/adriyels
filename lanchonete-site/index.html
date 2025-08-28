@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lanchonete do Bairro</title>
+  <meta name="description" content="Lanchonete do Bairro - Sabor que conquista!">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <!-- Header -->
+  <header class="bg-red-600 text-white p-6 text-center">
+    <div class="max-w-5xl mx-auto flex flex-col items-center gap-3">
+      <img src="img/logo.png" alt="Logo da Lanchonete" class="w-16 h-16 rounded-full ring-4 ring-white">
+      <h1 class="text-3xl font-extrabold">🍔 Lanchonete do Bairro</h1>
+      <p class="opacity-90">Sabor que conquista!</p>
+    </div>
+  </header>
+
+  <!-- Redes sociais -->
+  <section class="text-center my-8">
+    <h2 class="text-xl font-semibold mb-3">Siga a gente</h2>
+    <div class="flex justify-center gap-6">
+      <a href="https://instagram.com/seuusuario" target="_blank" class="hover:underline">Instagram</a>
+      <a href="https://facebook.com/seuusuario" target="_blank" class="hover:underline">Facebook</a>
+      <a href="https://wa.me/5500000000000" target="_blank" class="hover:underline">WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- Localização -->
+  <section class="my-10 px-4">
+    <h2 class="text-2xl font-bold text-center mb-4">Onde estamos</h2>
+    <div class="max-w-5xl mx-auto w-full h-80">
+      <!-- Substitua SEU_LINK_DO_MAPS pelo link de incorporação do Google Maps -->
+      <iframe class="w-full h-full rounded-xl shadow-md"
+        src="https://www.google.com/maps/embed?pb=SEU_LINK_DO_MAPS"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+  <!-- Cardápio -->
+  <section class="my-10 px-4">
+    <h2 class="text-2xl font-bold text-center mb-6">Nosso Cardápio</h2>
+    <div class="max-w-5xl mx-auto grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Item 1 -->
+      <article class="bg-white rounded-xl shadow p-4 hover:shadow-lg transition">
+        <img src="img/hamburguer.jpg" alt="Hambúrguer Artesanal" class="rounded-lg mb-4 w-full h-40 object-cover">
+        <h3 class="font-bold text-lg">Hambúrguer Artesanal</h3>
+        <p class="text-gray-600">Pão brioche, carne 160g e queijo.</p>
+        <p class="text-red-600 font-bold mt-2">R$ 25,00</p>
+      </article>
+      <!-- Item 2 -->
+      <article class="bg-white rounded-xl shadow p-4 hover:shadow-lg transition">
+        <img src="img/batata.jpg" alt="Batata Frita" class="rounded-lg mb-4 w-full h-40 object-cover">
+        <h3 class="font-bold text-lg">Batata Frita</h3>
+        <p class="text-gray-600">Crocante e sequinha.</p>
+        <p class="text-red-600 font-bold mt-2">R$ 12,00</p>
+      </article>
+      <!-- Item 3 -->
+      <article class="bg-white rounded-xl shadow p-4 hover:shadow-lg transition">
+        <img src="img/suco.jpg" alt="Suco Natural" class="rounded-lg mb-4 w-full h-40 object-cover">
+        <h3 class="font-bold text-lg">Suco Natural</h3>
+        <p class="text-gray-600">Sabores variados.</p>
+        <p class="text-red-600 font-bold mt-2">R$ 8,00</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section class="my-10 px-4">
+    <h2 class="text-2xl font-bold text-center mb-6">Fale com a gente</h2>
+    <form action="https://formspree.io/f/SEU_FORM_ID" method="POST" class="max-w-lg mx-auto bg-white p-6 rounded-xl shadow space-y-4">
+      <div>
+        <label class="block text-sm font-medium mb-1">Nome</label>
+        <input type="text" name="nome" placeholder="Seu nome" required class="w-full p-3 border rounded">
+      </div>
+      <div>
+        <label class="block text-sm font-medium mb-1">E-mail</label>
+        <input type="email" name="email" placeholder="Seu e-mail" required class="w-full p-3 border rounded">
+      </div>
+      <div>
+        <label class="block text-sm font-medium mb-1">Mensagem</label>
+        <textarea name="mensagem" placeholder="Sua mensagem" required class="w-full p-3 border rounded"></textarea>
+      </div>
+      <button type="submit" class="w-full bg-red-600 text-white py-3 rounded-lg hover:bg-red-700">Enviar</button>
+    </form>
+    <p class="text-center text-sm text-gray-600 mt-3">Para o formulário funcionar, troque <code>SEU_FORM_ID</code> pelo ID do seu formulário no Formspree.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white text-center p-6 text-sm">
+    <p>&copy; 2025 Lanchonete do Bairro — Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
